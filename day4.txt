@@ -1,1 +1,2 @@
 this is a working area
+this is stagging area
